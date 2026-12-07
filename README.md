@@ -1,16 +1,50 @@
-# acqa_erick
+# App Flutter com Firebase
 
-A new Flutter project.
+Aplicativo mobile desenvolvido em **Flutter (Dart)** com integração ao **Firebase**, criado como projeto de estudos durante a graduação em Análise e Desenvolvimento de Sistemas.
 
-## Getting Started
+> **Transparência:** este é um projeto de estudos, feito para aprender Flutter e a integração com os serviços do Firebase (configuração do app, banco de dados e regras). Não é um produto publicado em loja.
 
-This project is a starting point for a Flutter application.
+## O que o projeto demonstra
 
-A few resources to get you started if this is your first Flutter project:
+- Estrutura de um app Flutter (telas, widgets e organização do projeto)
+- Configuração do Firebase no app (`firebase.json`, `google-services`/regras)
+- Uso de regras de banco de dados do Firebase (`database.rules.json`)
+- Boas práticas iniciais de um projeto mobile multiplataforma (Android/iOS a partir do mesmo código)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tecnologias
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** e **Dart**
+- **Firebase** (configuração e Realtime Database/rules)
+- Android Studio / VS Code
+
+## Como rodar
+
+Pré-requisitos: Flutter SDK instalado e um projeto Firebase próprio configurado (as chaves de acesso não ficam no repositório).
+
+```bash
+git clone https://github.com/ErickWilker/app-flutter-firebase.git
+cd app-flutter-firebase
+flutter pub get
+flutter run
+```
+
+## Estrutura
+
+```
+app-flutter-firebase/
+├── lib/                 # Código Dart do aplicativo
+├── pubspec.yaml         # Dependências do Flutter
+├── firebase.json        # Configuração do Firebase
+├── database.rules.json  # Regras do banco de dados
+└── README.md
+```
+
+## Próximos passos
+
+- Tela de login com Firebase Authentication
+- CRUD completo usando os dados do banco
+- Publicar uma versão de demonstração (APK de teste)
+
+---
+
+Desenvolvido por **Erick Wilker** como projeto de estudos em Flutter e Firebase.
